@@ -217,6 +217,9 @@ tempCodeRunnerFile.py
 # Marimo
 marimo/_static/
 marimo/_lsp/
+
+# Pessoais 
+docs/
 __marimo__/
 
 # Streamlit
