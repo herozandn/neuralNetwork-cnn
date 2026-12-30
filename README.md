@@ -1,6 +1,8 @@
 # neuralNetwork-cnn
 Rede neural CNN criada do zero com numpy
 
+# Organização
+
 Projeto está nos conformes da seguinte organização:
   * Camadas: um arquivo com as classes (convolução, ReLU, pooling, densa, softmax), cada uma com forward e backward.
   * Gradiente numérico: um arquivo de utilitários, separado das camadas.
